@@ -8,5 +8,4 @@ function sumNumbers(numberList) {
   return suma;
 }
 
-// Probar la función
 console.log("La suma de los números es:", sumNumbers(numbers));

@@ -6,19 +6,16 @@ const users = [
   { name: "Khamala", years: 16 },
 ];
 
-// Inicializamos los textos
 let menores = "Usuarios menores de edad: ";
 let mayores = "Usuarios mayores de edad: ";
 
-// Recorremos el array de usuarios
 for (const user of users) {
-    if (user.years < 18) {
-        menores += user.name + " ";
-    } else {
-        mayores += user.name + " ";
-    }
+  if (user.years < 18) {
+    menores += user.name + " ";
+  } else {
+    mayores += user.name + " ";
+  }
 }
 
-// Mostramos los resultados
 console.log(menores.trim());
 console.log(mayores.trim());

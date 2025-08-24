@@ -1,26 +1,25 @@
 const names = [
-  'Peter',
-  'Steve',
-  'Tony',
-  'Natasha',
-  'Clint',
-  'Logan',
-  'Xabier',
-  'Bruce',
-  'Peggy',
-  'Jessica',
-  'Marc'
+  "Peter",
+  "Steve",
+  "Tony",
+  "Natasha",
+  "Clint",
+  "Logan",
+  "Xabier",
+  "Bruce",
+  "Peggy",
+  "Jessica",
+  "Marc",
 ];
 
 function nameFinder(nameList, nameToFind) {
-  const index = nameList.indexOf(nameToFind); // Buscamos la posición del elemento
+  const index = nameList.indexOf(nameToFind);
   if (index !== -1) {
-    return { exists: true, position: index }; // Si existe, devolvemos true y la posición
+    return { exists: true, position: index };
   } else {
-    return { exists: false }; // Si no existe, devolvemos false
+    return { exists: false };
   }
 }
 
-// Probar la función
-console.log(nameFinder(names, 'Tony'));   // { exists: true, position: 2 }
-console.log(nameFinder(names, 'Wanda'));  // { exists: false }
+console.log(nameFinder(names, "Tony")); // { exists: true, position: 2 }
+console.log(nameFinder(names, "Wanda")); // { exists: false }

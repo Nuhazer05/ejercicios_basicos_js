@@ -8,15 +8,13 @@ console.log("3.2 ->", 10 / 2);
 console.log("3.3 ->", 15 % 9);
 
 // 3.4 Usa el correcto operador de asignación que resultará en o = 15,
-// teniendo dos variables p = 10 y j = 5.
 let p = 10;
 let j = 5;
-let o = p + j; // 10 + 5 = 15
+let o = p + j;
 console.log("3.4 ->", o);
 
 // 3.5 Usa el correcto operador de asignación que resultará en i = 50,
-// teniendo dos variables c = 10 y m = 5.
 let c = 10;
 let m = 5;
-let i = c * m; // 10 * 5 = 50
+let i = c * m;
 console.log("3.5 ->", i);

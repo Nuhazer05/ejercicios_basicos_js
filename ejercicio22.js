@@ -9,15 +9,11 @@ const foodSchedule = [
   { name: "Pasta", isVegan: true },
 ];
 
-let fruitIndex = 0; // para recorrer el array de frutas sin repetir
-
+let fruitIndex = 0;
 for (let i = 0; i < foodSchedule.length; i++) {
   if (!foodSchedule[i].isVegan) {
-    // Reemplazamos el nombre por la fruta actual
     foodSchedule[i].name = fruits[fruitIndex];
-    // Aumentamos el índice de frutas para la siguiente no vegana
     fruitIndex++;
-    // Evitamos usar más frutas de las disponibles
     if (fruitIndex >= fruits.length) {
       fruitIndex = 0;
     }

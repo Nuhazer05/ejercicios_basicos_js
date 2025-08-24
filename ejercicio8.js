@@ -1,9 +1,16 @@
-const avengers = ['Hulk', 'Thor', 'Iron Man', 'Captain A.', 'Spiderman', 'Captain M.'];
+const avengers = [
+  "Hulk",
+  "Thor",
+  "Iron Man",
+  "Captain A.",
+  "Spiderman",
+  "Captain M.",
+];
 
 function findLongestWord(stringList) {
-  if (stringList.length === 0) return null; // Por si el array está vacío
+  if (stringList.length === 0) return null;
 
-  let longestWord = stringList[0]; // Inicializamos con el primer elemento
+  let longestWord = stringList[0];
 
   for (let i = 1; i < stringList.length; i++) {
     if (stringList[i].length > longestWord.length) {
@@ -14,5 +21,4 @@ function findLongestWord(stringList) {
   return longestWord;
 }
 
-// Probar la función
 console.log("La palabra más larga es:", findLongestWord(avengers));

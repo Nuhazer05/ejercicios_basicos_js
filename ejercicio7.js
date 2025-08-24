@@ -8,7 +8,6 @@ function greaterNumber(numberOne, numberTwo) {
   }
 }
 
-// Ejemplos de uso
 greaterNumber(10, 20); // Debe mostrar 20
 greaterNumber(50, 25); // Debe mostrar 50
 greaterNumber(30, 30); // Debe mostrar que son iguales
